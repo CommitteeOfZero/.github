@@ -7,3 +7,10 @@ Our current priority is 5pb./MAGES.'s Science Adventure (SciADV) series, which c
 **E-mail us with queries, suggestions, requests, and applications at: [sonome@dareno.me](mailto:sonome@dareno.me)**
 
 **Or join [our Discord](https://discord.gg/rq4GGCh)!**
+
+
+### Policies
+
+If you want to contribute to one of our codebases, please refer to [our contributing guide](../CONTRIBUTING.md).
+
+If you want to use one of our projects in your own project, please refer to [our usage policy](../USAGE_POLICY.md).
